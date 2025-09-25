@@ -8,6 +8,7 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 
 public class DBConnection {
+
     private static final String URL = "jdbc:sqlserver://localhost:1433;databaseName=demodb;encrypt=false";
     private static final String USER = "sa";
     private static final String PASS = "sa";  //hiệu chỉnh theo theo SQL Server của bạn

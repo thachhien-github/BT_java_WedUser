@@ -1,0 +1,128 @@
+/* ===== Reset & Base ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* ===== Containers ===== */
+.container, .form-container {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    width: 500px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.list-container {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    width: 900px;         
+    margin: 50px auto;
+    text-align: center;
+    overflow-x: auto;        
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ===== Buttons & Links ===== */
+a.btn, a.add, a.home {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 20px;
+    margin: 8px 5px;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+a.btn {
+    background: #4CAF50;
+}
+a.btn:hover {
+    background: #45a049;
+}
+
+a.add {
+    background: #2196F3;
+}
+a.add:hover {
+    background: #1976D2;
+}
+
+a.home {
+    background: #FF9800;
+}
+a.home:hover {
+    background: #e68900;
+}
+
+/* ===== Form ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+form label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+form input, form select {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+form input[type="submit"] {
+    background: #4CAF50;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+form input[type="submit"]:hover {
+    background: #45a049;
+}
+
+/* ===== Table ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;      
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    table-layout: auto;  
+}
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: center;
+    white-space: nowrap; 
+}
+table th {
+    background: #2196F3;
+    color: #fff;
+}
+table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+table tr:hover {
+    background: #f1f1f1;
+}
+
+/* ===== Extra Links Section ===== */
+.links {
+    margin-top: 20px;
+}

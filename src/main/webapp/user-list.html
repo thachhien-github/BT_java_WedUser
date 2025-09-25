@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>User List</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="list-container">
+            <h2>User List</h2>
+            <div class="links">
+                <a href="form-insert.html" class="add">➕ Add New User</a>
+                <a href="index.html" class="home">🏠 Home</a>
+            </div>
+
+            <table id="userTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Country</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <script>
+            fetch("UserServlet?action=list")
+                    .then(res => res.json())
+                    .then(data => {
+                        let tbody = document.querySelector("#userTable tbody");
+                        tbody.innerHTML = "";
+                        data.forEach(u => {
+                            tbody.innerHTML += `
+                            <tr>
+                                <td>${u.id}</td>
+                                <td>${u.name}</td>
+                                <td>${u.email}</td>
+                                <td>${u.country}</td>
+                            </tr>`;
+                        });
+                    })
+                    .catch(err => console.error("Error loading users:", err));
+        </script>
+    </body>
+</html>

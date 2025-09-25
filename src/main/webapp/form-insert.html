@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Add New User</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="form-container">
+            <h2>Add New User</h2>
+            <form action="UserServlet?action=insert" method="post">
+                <label>Name:</label>
+                <input type="text" name="name" required>
+
+                <label>Password:</label>
+                <input type="password" name="password" required>
+
+                <label>Email:</label>
+                <input type="email" name="email" required>
+
+                <label>Country:</label>
+                <select name="country">
+                    <option value="Vietnam">Vietnam</option>
+                    <option value="Laos">Laos</option>
+                    <option value="Cambodia">Cambodia</option>
+                    <option value="Singapore">Singapore</option>
+                </select>
+
+                <input type="submit" value="Save">
+            </form>
+
+            <div class="links">
+                <a href="UserServlet?action=list" class="btn">⬅ Back to List</a>
+                <a href="index.html" class="home">🏠 Home</a>
+            </div>
+        </div>
+    </body>
+</html>
